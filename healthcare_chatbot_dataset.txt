@@ -1,0 +1,72 @@
+I have fever || You may have a viral infection. Drink fluids and take rest.
+I have high fever || Monitor your temperature and consult a doctor if it persists.
+My body is hot || It could be fever. Stay hydrated and rest.
+I feel chills and fever || This may indicate an infection. Please consult a doctor if severe.
+
+I have cold || It might be a common cold. Drink warm fluids and take rest.
+I have cough || It could be a throat infection. Stay hydrated.
+I have cough and cold || It might be a common cold. Stay warm and drink hot fluids.
+My nose is blocked || You may have sinus congestion. Try steam inhalation.
+
+I have headache || It may be due to stress or dehydration. Take rest and drink water.
+Severe headache || It could be migraine. Avoid bright lights and consult a doctor if needed.
+My head hurts || Please take rest and stay hydrated.
+
+I have stomach pain || It could be indigestion. Avoid oily food and stay hydrated.
+I have diarrhea || Drink ORS and stay hydrated.
+I feel like vomiting || Avoid solid food for some time and drink fluids.
+I have acidity || Avoid spicy food and eat smaller meals.
+
+I feel tired || You might be experiencing fatigue. Ensure proper sleep.
+I feel weak || Eat nutritious food and take rest.
+I have no energy || You may need proper nutrition and rest.
+
+I have chest pain || Chest pain can be serious. Please consult a doctor immediately.
+Pain in chest || Seek medical attention immediately.
+
+I have sore throat || Gargle with warm salt water and drink warm fluids.
+Throat pain || It could be infection. Avoid cold drinks.
+
+I feel dizzy || You may be dehydrated. Drink water and rest.
+I have dizziness || Check your BP and stay hydrated.
+
+What is diabetes || Diabetes is a condition where blood sugar levels are high.
+Symptoms of diabetes || Frequent urination, increased thirst, and fatigue.
+How to control diabetes || Maintain diet, exercise, and take medications.
+
+What is high BP || High BP is increased pressure in blood vessels.
+Symptoms of BP || Headache, dizziness, and nosebleeds.
+How to reduce BP || Reduce salt intake and exercise regularly.
+
+What is covid || COVID-19 is a viral infection affecting the respiratory system.
+Covid symptoms || Fever, cough, loss of smell, breathing issues.
+How to prevent covid || Wear mask, wash hands, and maintain distance.
+
+I have skin rash || It could be allergy. Avoid irritants and consult doctor.
+I have itching || Use anti-allergic medication and keep skin clean.
+
+I have allergy || Avoid allergens and take antihistamines.
+Sneezing continuously || It may be allergic rhinitis.
+
+Heart disease symptoms || Chest pain, shortness of breath, fatigue.
+How to keep heart healthy || Exercise, healthy diet, and avoid smoking.
+
+What is health || Health is a state of physical, mental, and social well-being.
+How to stay healthy || Eat balanced diet, exercise, and sleep well.
+Importance of water || Water is essential for body functions and hydration.
+How much water to drink || Drink at least 2-3 liters daily.
+
+I feel stressed || Practice relaxation techniques and take breaks.
+I feel anxious || Try deep breathing and meditation.
+I feel depressed || Please talk to someone and seek professional help.
+
+Burn injury || Cool the burn under running water and cover it.
+Cut injury || Clean the wound and apply antiseptic.
+Nose bleeding || Lean forward and pinch your nose.
+
+I have body pain || It could be due to fatigue or infection. Take rest.
+Joint pain || Apply heat and consult doctor if persistent.
+Back pain || Maintain posture and do light exercises.
+Eye pain || Avoid screen and rest your eyes.
+Ear pain || Consult a doctor if pain continues.
+Tooth pain || Maintain oral hygiene and visit dentist.
